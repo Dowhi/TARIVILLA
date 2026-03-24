@@ -1,16 +1,38 @@
-# React + Vite
+# 🚖 TARIVILLA (TARIfa-VIa-seviLLA)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Calculadora de tarifas de taxi interurbanas para Andalucía.**
 
-Currently, two official plugins are available:
+TARIVILLA es una PWA (Progressive Web App) diseñada para calcular con precisión los costes de trayectos de taxi urbanos en Sevilla e interurbanos en toda la Comunidad Autónoma de Andalucía (Tarifas 7 y 8).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 **Prueba la aplicación aquí:** [https://dowhi.github.io/TARIVILLA/](https://dowhi.github.io/TARIVILLA/)
 
-## React Compiler
+## ✨ Características
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📍 **Localización automática:** Usa el GPS para detectar tu origen actual.
+- 🗺️ **Cálculo preciso:** Integración con Google Maps para distancias por carretera.
+- 🕒 **Tarificación automática:** Detecta Laboral (T7) o Festivo/Nocturno (T8) según la hora y calendario local.
+- 🛠️ **Configuración flexible:** Panel de ajustes para actualizar los precios del BOJA.
+- 📱 **Instalable:** Funciona como aplicación nativa en tu móvil (PWA).
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React + Vite
+- **Estilos:** Tailwind CSS (Dark Mode optimizado)
+- **Maps API:** Google Maps (js-api-loader)
+- **Deployment:** GitHub Actions
+
+## 📦 Instalación Local
+
+```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar en desarrollo
+npm run dev
+
+# Construir para producción
+npm run build
+```
+
+---
+*Desarrollado para la gestión eficiente de tarifas de taxi conforme a la normativa vigente.*
