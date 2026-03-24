@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Roboto:wght@400;500;700&display=swap');
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-brand-navy text-brand-text-primary font-sans antialiased selection:bg-brand-main/30;
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply font-headings;
+}
+
+/* Glassmorphism utility - DOWHI Style */
+.glass {
+  @apply bg-brand-slate/60 backdrop-blur-md border border-brand-border shadow-2xl rounded-brand-card;
+}
+
+/* Brand Button Base */
+.btn-brand {
+  @apply relative overflow-hidden transition-all duration-300 active:scale-95 disabled:opacity-50 disabled:pointer-events-none font-bold rounded-brand-btn;
+}
+
+.btn-large {
+  @apply px-8 py-5 text-xl;
+}
