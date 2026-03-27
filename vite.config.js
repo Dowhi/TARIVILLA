@@ -14,6 +14,8 @@ export default defineConfig({
         name: 'TARIVILLA - Taxi Sevilla',
         short_name: 'TARIVILLA',
         description: 'Calculadora de tarifas de taxi interurbanas para Andalucía',
+        start_url: '/TARIVILLA/',
+        scope: '/TARIVILLA/',
         theme_color: '#0F172A',
         background_color: '#0F172A',
         display: 'standalone',
